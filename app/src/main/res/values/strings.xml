@@ -1,1 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HANNZY MAPPER</string>
+    <string name="service_description">HANNZY MAPPER turns physical keyboard keys into touches at positions you choose, and shows the floating control panel and virtual mouse. It reads key presses only to map them. It does not read screen content, store what you type, or send data anywhere.</string>
+</resources>
 
